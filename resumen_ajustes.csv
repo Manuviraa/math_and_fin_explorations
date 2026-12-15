@@ -1,0 +1,11 @@
+﻿Columna,n,Distribución,Parámetros,KS p-valor
+Tiempo por 3 cajas,33,triang,"{'c': np.float64(0.13791488621594875), 'loc': np.float64(55.950293711959134), 'scale': np.float64(43.35794660946721)}",0.7227
+Revision,100,lognorm,"{'s': np.float64(0.2388768180083293), 'loc': 15.520922269043252, 'scale': np.float64(103.8016708715273)}",0.9561
+Lavado,100,norm,"{'loc': np.float64(50.20010000000001), 'scale': np.float64(2.7145937062477694)}",0.4108
+Secado,100,weibull_min,"{'c': np.float64(2.053453241474889), 'loc': np.float64(28.166630837748805), 'scale': np.float64(23.860121123445474)}",0.9453
+Sacar lavado,100,lognorm,"{'s': np.float64(0.22036737061184875), 'loc': 16.28374134042933, 'scale': np.float64(42.82457817880179)}",0.9589
+Sacar mesa,100,norm,"{'loc': np.float64(60.6246), 'scale': np.float64(9.446541210411354)}",0.9101
+Armado de paquete,100,lognorm,"{'s': np.float64(0.298087713126764), 'loc': 9.932963262692938, 'scale': np.float64(18.82174821146099)}",0.5229
+Carga por caja,30,triang,"{'c': np.float64(0.5819993713138534), 'loc': np.float64(98.3830893361857), 'scale': np.float64(35.37273582881141)}",0.7774
+Cajas de mesa,100,gamma,"{'a': np.float64(1.9280229970412108), 'loc': np.float64(0.34235669394247104), 'scale': np.float64(3.857660320077587)}",0.4848
+Cajas lavadas,100,expon,"{'loc': 1.0, 'scale': 10.89}",0.6471
